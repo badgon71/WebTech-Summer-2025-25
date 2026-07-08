@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product price calcutor </title>
+    <script src="script.js"></script>
+</head>
+<body>
+     <form  onkeyup="return cal()">
+    <fieldset>
+        <legend>
+            Product cart 
+        </legend>
+        <table>
+            <tr>
+                <td>Product Name</td>
+                <td><input type="text" name="productName" id="productName" readonly value="Asus VivoBook s15"></td>
+
+            </tr>
+            <tr>
+                <td>Product Price</td>
+                <td><input type="text" name="productPrice" id="productPrice" readonly value="50000"></td>
+               
+            </tr>
+            <tr>
+                <td>Product Quantity</td>
+                <td> <input type="number" name="Quantity" id="Quantity" min="0"></td>
+                <td><span id="quantityError" style="color:red;"></span></td>
+            </tr>
+            <tr>
+                <td> 
+                    Payable Amount
+                </td>
+                <td><input type="text" name="PayableAmount" id="PayableAmount" readonly> </td>
+                <td></td>
+
+            </tr>
+            <tr>
+                <td></td>
+                <td><button style="display:none;" id="addbutton"> Add</button></td>
+            </tr>
+        </table>
+        
+    </fieldset>
+    </form>
+
+
+    
+</body>
+</html>
