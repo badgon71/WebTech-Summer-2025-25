@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f2f6fa;
+  font-family: Arial, sans-serif;
+}
+
+#container {
+  width: 650px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #e8f4ff;
+  border: 1px solid #b8d8f0;
+  border-radius: 8px;
+  /* box-shadow: 0px 3px 10px gray; */
+}
+
+h2 {
+  text-align: center;
+  color: #234e70;
+}
+
+#formTable {
+  width: 100%;
+}
+
+#formTable td {
+  padding: 7px;
+}
+
+label {
+  font-weight: bold;
+}
+
+.required {
+  color: red;
+}
+
+input,
+select {
+  width: 230px;
+  padding: 8px;
+  border: 1px solid lightslategray;
+  border-radius: 4px;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin: 0;
+}
+
+#buttonArea {
+  text-align: center;
+  padding-top: 15px;
+}
+
+button {
+  padding: 10px 25px;
+  background-color: #2878b5;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #195c8e;
+}
+
+#successMessage {
+  text-align: center;
+  font-weight: bold;
+}
+
+
+ #studentListContainer {
+  width: 1000px;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#studentTable {
+  width: 100%;
+  background-color: white;
+}
+
+#studentTable th {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+  background-color: blue;
+  color: white;
+}
+
+#studentTable td {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+}
+
+#emptyMessage {
+  color: gray;
+}
